@@ -8,7 +8,7 @@
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
   <meta name="apple-mobile-web-app-title" content="Studio OPR SEBARU">
   <link rel="manifest" href="./manifest.json">
-  <link rel="apple-touch-icon" href="./icons/icon-192.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="./icons/apple-touch-icon.png">
   <title>STUDIO OPR SEBARU</title>
   <style>
     *{box-sizing:border-box}
@@ -34,16 +34,12 @@
   </main>
   <script>
     const APP_URL = "https://script.google.com/a/macros/moe-dl.edu.my/s/AKfycbw6L04CefRgDOMwRlx4RjF-JUOBsDOHHVpkN_lCg1HlCkx54ojOUhbgcyS5eNruCQUb/exec";
-    // Do not embed Apps Script in an iframe. Navigate in the top-level
-    // browser context so Google Workspace authentication can complete.
+    // Keep this branded GitHub page visible so iPhone Safari can
+    // register the PWA icon when the user chooses Add to Home Screen.
+    // Open Apps Script only after the user taps the button.
     document.getElementById("openApp").href = APP_URL;
-    window.setTimeout(() => {
-      document.getElementById("status").textContent =
-        "Jika aplikasi belum terbuka, tekan butang di bawah.";
-    }, 1800);
-    // Top-level navigation is more reliable than a cross-origin iframe
-    // in iOS Home Screen standalone mode.
-    window.location.replace(APP_URL);
+    document.getElementById("status").textContent =
+      "Tekan butang di bawah untuk membuka aplikasi OPR.";
   </script>
 </body>
 </html>
