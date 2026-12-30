@@ -1,4 +1,4 @@
-const CACHE_NAME = "sebaru-opr-launch-v4";
+const CACHE_NAME = "sebaru-opr-launch-v5";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png", "./icons/apple-touch-icon.png"];
 
 self.addEventListener("install", event => {

@@ -1,9 +1,9 @@
 {
   "id": "./",
   "name": "STUDIO OPR SEBARU",
-  "short_name": "Studio OPR",
+  "short_name": "STUDIO OPR",
   "description": "Aplikasi One Page Report SK Bandar Baru Kuala Selangor",
-  "start_url": "./",
+  "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",
   "background_color": "#0b2b63",
@@ -20,6 +20,12 @@
       "sizes": "512x512",
       "type": "image/png",
       "purpose": "any"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
     }
   ]
 }

@@ -40,6 +40,15 @@
     document.getElementById("openApp").href = APP_URL;
     document.getElementById("status").textContent =
       "Tekan butang di bawah untuk membuka aplikasi OPR.";
+
+    // Register the service worker so Android Chrome can install this PWA.
+    if ("serviceWorker" in navigator) {
+      window.addEventListener("load", () => {
+        navigator.serviceWorker.register("./sw.js", { scope: "./" })
+          .then(() => console.log("STUDIO OPR SEBARU service worker registered"))
+          .catch(error => console.error("Service worker registration failed:", error));
+      });
+    }
   </script>
 </body>
 </html>
